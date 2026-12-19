@@ -1,6 +1,6 @@
 # monzo-mcp
 
-A TypeScript [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for the [Monzo Bank REST API](https://docs.monzo.com/#introduction) — no Python required.
+A TypeScript [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for the [Monzo Bank REST API](https://docs.monzo.com/#introduction).
 
 ## Features
 
